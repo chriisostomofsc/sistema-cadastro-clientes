@@ -74,4 +74,4 @@ Desenvolvedor Fullstack Júnior | Analista de Dados em formação
 
 ---
 
- *Projeto desenvolvido para fins educacionais e de portfólio.*
+ 
